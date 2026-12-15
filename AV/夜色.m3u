@@ -1,144 +1,53 @@
 #EXTM3U
-#EXTINF:-1 group-title="🌲松视",極限電影台
-http://srteamhls.gotvsports.com:41111/s0doso0ydxe3yk2s/index.m3u8
-#EXTINF:-1 group-title="🌲松视",松視1
-http://srteamhls.gotvsports.com:41111/wryqzmqlxxmi1zs2/index.m3u8
-#EXTINF:-1 group-title="🌲松视",松視2
-http://srteamhls.gotvsports.com:41111/5bllcktdn92dudy6/index.m3u8
-#EXTINF:-1 group-title="🌲松视",松視3
-http://srteamhls.gotvsports.com:41111/nzz5mti2l46gknhp/index.m3u8
-#EXTINF:-1 group-title="🌲松视",潘多拉完美
-http://srteamhls.gotvsports.com:41111/04v9iycrpkoelo1b/index.m3u8
-#EXTINF:-1 group-title="🌲松视",潘多拉粉紅
-http://srteamhls.gotvsports.com:41111/t08gdnfdy3rycim0/index.m3u8
-#EXTINF:-1 group-title="🌲松视",彩虹電影
-http://srteamhls.gotvsports.com:41111/w8chslnwkcidbh3r/index.m3u8
-#EXTINF:-1 group-title="🌲松视",彩虹R
-http://srteamhls.gotvsports.com:41111/f35jovi7msk6dd4p/index.m3u8
-#EXTINF:-1 group-title="🌲松视",彩虹E
-http://srteamhls.gotvsports.com:41111/gk1lhs34k93w0egd/index.m3u8
-#EXTINF:-1 group-title="🌲松视",香蕉台
-http://srteamhls.gotvsports.com:41111/o1um0allc3pkwbae/index.m3u8
-#EXTINF:-1 group-title="🌲松视",樂活台
-http://srteamhls.gotvsports.com:41111/i0a2mditbdzv0h4e/index.m3u8
-#EXTINF:-1 group-title="🌲松视",HOT
-http://srteamhls.gotvsports.com:41111/krxh0hci5hfbsq7o/index.m3u8
-#EXTINF:-1 group-title="🌲松视",Happy
-http://srteamhls.gotvsports.com:41111/ynmiv1i5as4k1oue/index.m3u8
 
-
-#EXTINF:-1 group-title="🌲松视系列",俄罗斯极限电影台
-http://ef90a6cd.rossteleccom.net/iptv/2TBC4G2WWDG6RSUSN5SXSQEC/14158/index.m3u8
-#EXTINF:-1 tvg-id="19" tvg-name="极限电影台" tvg-logo="" group-title="🌲松视系列",极限电影台
-http://x315601.serv00.net/cr.php?url=http://lc.aacalive.com:26789/i/ghjnvq5o/8c855fdf/index.m3u8
-#EXTINF:-1 tvg-id="20" tvg-name="松视1" tvg-logo="" group-title="🌲松视系列",松视1
-http://x315601.serv00.net/cr.php?url=http://lc.aacalive.com:26789/i/ghjnvq5o/8c85giea/index.m3u8
-#EXTINF:-1 tvg-id="22" tvg-name="松视2" tvg-logo="" group-title="🌲松视系列",松视2
-http://x315601.serv00.net/cr.php?url=http://lc.aacalive.com:26789/i/ghjnvq5o/8c85fsaf/index.m3u8
-#EXTINF:-1 tvg-id="17" tvg-name="潘多拉" tvg-logo="" group-title="🌲松视系列",潘多拉
-http://x315601.serv00.net/cr.php?url=http://lc.aacalive.com:26789/i/ghjnvq5o/8c855d75/index.m3u8
-#EXTINF:-1 tvg-id="18" tvg-name="彩虹台" tvg-logo="" group-title="🌲松视系列",彩虹台
-http://x315601.serv00.net/cr.php?url=http://lc.aacalive.com:26789/i/ghjnvq5o/8c855daa/index.m3u8
-#EXTINF:-1 tvg-id="14" tvg-name="驚艷台" tvg-logo="" group-title="🌲松视系列",驚艷台
-http://x315601.serv00.net/cr.php?url=http://lc.aacalive.com:26789/i/ghjnvq5o/sajdxxzc/index.m3u8
-#EXTINF:-1 tvg-id="15" tvg-name="香蕉台" tvg-logo="" group-title="🌲松视系列",香蕉台
-http://x315601.serv00.net/cr.php?url=http://lc.aacalive.com:26789/i/ghjnvq5o/mdfdc123/index.m3u8
-#EXTINF:-1 tvg-id="21" tvg-name="HAPPY" tvg-logo="" group-title="🌲松视系列",HAPPY
-http://x315601.serv00.net/cr.php?url=http://lc.aacalive.com:26789/i/ghjnvq5o/mdfdc125/index.m3u8
-#EXTINF:-1 tvg-id="16" tvg-name="麻豆映画" tvg-logo="" group-title="🌲松视系列",麻豆映画
-http://x315601.serv00.net/cr.php?url=http://lc.aacalive.com:26789/i/ghjnvq5o/asdm3134/index.m3u8
-#EXTINF:-1 tvg-id="1" tvg-name="麻豆原创 tvg-logo="" group-title="🌲松视系列",麻豆原创
-http://x315601.serv00.net/cr.php?url=http://lc.aacalive.com:26789/i/ghjnvq5o/8jainsbq/index.m3u8
-#EXTINF:-1 tvg-id="2" tvg-name="中字劇場1" tvg-logo="" group-title="🌲松视系列",中字劇場1
-http://x315601.serv00.net/cr.php?url=http://lc.aacalive.com:26789/i/ghjnvq5o/v19a2133/index.m3u8
-#EXTINF:-1 tvg-id="3" tvg-name="中字劇場2" tvg-logo="" group-title="🌲松视系列",中字劇場2
-http://x315601.serv00.net/cr.php?url=http://lc.aacalive.com:26789/i/ghjnvq5o/56ffe9b8/index.m3u8
-#EXTINF:-1 tvg-id="4" tvg-name="中字劇場3" tvg-logo="" group-title="🌲松视系列",中字劇場3
-http://x315601.serv00.net/cr.php?url=http://lc.aacalive.com:26789/i/ghjnvq5o/2a8cba45/index.m3u8
-#EXTINF:-1 tvg-id="5" tvg-name="中字劇場4" tvg-logo="" group-title="🌲松视系列",中字劇場4
-http://x315601.serv00.net/cr.php?url=http://lc.aacalive.com:26789/i/ghjnvq5o/48a8dcb9/index.m3u8
-#EXTINF:-1 tvg-id="6" tvg-name="中字劇場5" tvg-logo="" group-title="🌲松视系列",中字劇場5
-http://x315601.serv00.net/cr.php?url=http://lc.aacalive.com:26789/i/ghjnvq5o/e8f7e463/index.m3u8
-#EXTINF:-1 tvg-id="7" tvg-name="高清无码1" tvg-logo="" group-title="🌲松视系列",高清无码1
-http://x315601.serv00.net/cr.php?url=http://lc.aacalive.com:26789/i/ghjnvq5o/846a1ghm/index.m3u8
-#EXTINF:-1 tvg-id="8" tvg-name="高清无码2" tvg-logo="" group-title="🌲松视系列",高清无码2
-http://x315601.serv00.net/cr.php?url=http://lc.aacalive.com:26789/i/ghjnvq5o/1bf4a301/index.m3u8
-#EXTINF:-1 tvg-id="9" tvg-name="高清无码3" tvg-logo="" group-title="🌲松视系列",高清无码3
-http://x315601.serv00.net/cr.php?url=http://lc.aacalive.com:26789/i/ghjnvq5o/ahun18hg/index.m3u8
-#EXTINF:-1 tvg-id="10" tvg-name="高清无码4" tvg-logo="" group-title="🌲松视系列",高清无码4
-http://x315601.serv00.net/cr.php?url=http://lc.aacalive.com:26789/i/ghjnvq5o/84a15gbc/index.m3u8
-#EXTINF:-1 tvg-id="11" tvg-name="高清无码5" tvg-logo="" group-title="🌲松视系列",高清无码5
-http://x315601.serv00.net/cr.php?url=http://lc.aacalive.com:26789/i/ghjnvq5o/952a3vvv/index.m3u8
-#EXTINF:-1 tvg-id="12" tvg-name="高清无码6" tvg-logo="" group-title="🌲松视系列",高清无码6
-http://x315601.serv00.net/cr.php?url=http://lc.aacalive.com:26789/i/ghjnvq5o/984fa1vb/index.m3u8
-#EXTINF:-1 tvg-id="13" tvg-name="高清无码7" tvg-logo="" group-title="🌲松视系列",高清无码7
-http://x315601.serv00.net/cr.php?url=http://lc.aacalive.com:26789/i/ghjnvq5o/456oinav/index.m3u8
-
-
-
-#EXTINF:-1 group-title="🌲松视TS",松視1*1线
+#EXTINF:-1 group-title="🌲松视",松視1台
 http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/88.ts
-#EXTINF:-1 group-title="🌲松视TS",松視1*2线
+#EXTINF:-1 group-title="🌲松视",松視1台
 http://15.204.105.50:25461/G2s9zK2n9m/xDtwVfWM8T/88
-#EXTINF:-1 group-title="🌲松视TS",松視1*3线
-http://ctrl.yunshipin.bbroot.com:8080/streams/e5muhgtiwm/gc/playlist.m3u8
-#EXTINF:-1 group-title="🌲松视TS",松視2*1线
+#EXTINF:-1 group-title="🌲松视",松視2台
 http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/89.ts
-#EXTINF:-1 group-title="🌲松视TS",松視2*2线
+#EXTINF:-1 group-title="🌲松视",松視2台
 http://15.204.105.50:25461/G2s9zK2n9m/xDtwVfWM8T/89
-#EXTINF:-1 group-title="🌲松视TS",松視3*1线
+#EXTINF:-1 group-title="🌲松视",松視3台
 http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/90.ts
-#EXTINF:-1 group-title="🌲松视TS",松視3*2线
+#EXTINF:-1 group-title="🌲松视",松視3台
 http://15.204.105.50:25461/G2s9zK2n9m/xDtwVfWM8T/90
-#EXTINF:-1 group-title="🌲松视TS",松視4*1线
+#EXTINF:-1 group-title="🌲松视",松視4台
 http://166.88.186.26/live/ss4.m3u8
-#EXTINF:-1 group-title="🌲松视TS",驚艷台*1线
-http://15.204.105.50:25461/G2s9zK2n9m/xDtwVfWM8T/87
-#EXTINF:-1 group-title="🌲松视TS",驚艷台*2线
-http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/85.ts
-#EXTINF:-1 group-title="🌲松视TS",驚艷台*3线
-http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/87.ts
-#EXTINF:-1 group-title="🌲松视TS",驚艷台*4线
-https://t.freetv.fun/live/cai-hong.ts
-#EXTINF:-1 group-title="🌲松视TS",潘朵啦*1线
+#EXTINF:-1 group-title="🌲松视",潘朵啦
 http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/86.ts
-#EXTINF:-1 group-title="🌲松视TS",潘朵啦*2线
+#EXTINF:-1 group-title="🌲松视",潘朵啦
 http://15.204.105.50:25461/G2s9zK2n9m/xDtwVfWM8T/86
-#EXTINF:-1 group-title="🌲松视TS",潘朵啦*3线
-https://t.freetv.fun/live/pan-duo-la-1.ts
-#EXTINF:-1 group-title="🌲松视TS",潘朵啦*4线
-https://t.freetv.fun/live/pan-duo-la-3.ts
-#EXTINF:-1 group-title="🌲松视TS",潘朵啦*5线
-http://ctrl.yunshipin.bbroot.com:8080/streams/gn0v29wncgr/gc/playlist.m3u8
-
-#EXTINF:-1 group-title="🌲松视TS",香蕉台*1线
+#EXTINF:-1 group-title="🌲松视",驚艷台
+http://15.204.105.50:25461/G2s9zK2n9m/xDtwVfWM8T/87
+#EXTINF:-1 group-title="🌲松视",驚艷台
+http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/85.ts
+#EXTINF:-1 group-title="🌲松视",驚艷台
+http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/87.ts
+#EXTINF:-1 group-title="🌲松视",香蕉台
 http://15.204.105.50:25461/live/G2s9zK2n9m/xDtwVfWM8T/117.ts
-#EXTINF:-1 group-title="🌲松视TS",香蕉台*2线
-https://stream1.freetv.fun/58de13dd44637831a30fd05decc775f0648b376c707586e3dcbe7da08a87ea53.ctv
 
-#EXTINF:-1 group-title="🌲松视TS",奧視1台
+#EXTINF:-1 group-title="🌲松视",奧視1台
 http://125.227.210.55:1022/VideoInput/play.ts
-#EXTINF:-1 group-title="🌲松视TS",奧視2台
+#EXTINF:-1 group-title="🌲松视",奧視2台
 http://125.227.210.55:3031/VideoInput/play.ts
-#EXTINF:-1 group-title="🌲松视TS",HustlerHD
-http://88b9da48.kazmazpaz.ru:80/iptv/MVTMCC4UTAZVDT/244/manifest.m3u8
-#EXTINF:-1 group-title="🌲松视TS",花花公子EroxHD
+
+
+#EXTINF:-1 group-title="💋欧美成人",花花公子Erox HD
 http://88.212.7.11/live/test_erox_hd_hevc/playlist.m3u8
-#EXTINF:-1 group-title="🌲松视TS",Leo HD
-http://88.212.7.11/live/test_leo_hd_hevc/playlist.m3u8
-#EXTINF:-1 group-title="🌲松视TS",Brazzers HD
-http://88.212.7.11/live/test_brazzers_hd_hevc/playlist.m3u8
-#EXTINF:-1 group-title="🌲松视TS",Hustsler HD
-http://88.212.7.11/live/test_hustsler_hd_hevc/playlist.m3u8
-#EXTINF:-1 group-title="🌲松视TS",Eroxxx
+#EXTINF:-1 group-title="💋欧美成人",Eroxxx
 http://88.212.7.11/live/test_eroxxx_hd_hevc/playlist.m3u8
-#EXTINF:-1 group-title="🌲松视TS",Extasy
+#EXTINF:-1 group-title="💋欧美成人",Extasy
 http://88.212.7.11/live/test_extasy_hd_hevc/playlist.m3u8
-#EXTINF:-1 group-title="🌲松视TS",Desire
+#EXTINF:-1 group-title="💋欧美成人",Brazzers HD
+http://88.212.7.11/live/test_brazzers_hd_hevc/playlist.m3u8
+#EXTINF:-1 group-title="💋欧美成人",Leo HD
+http://88.212.7.11/live/test_leo_hd_hevc/playlist.m3u8
+#EXTINF:-1 group-title="💋欧美成人",Desire
 http://88.212.7.11/live/test_desire_hd_hevc/playlist.m3u8
-#EXTINF:-1 group-title="🌲松视TS",Dorcel
+#EXTINF:-1 group-title="💋欧美成人",Dorcel
 http://88.212.7.11/live/test_dorcel_hd_hevc/playlist.m3u8
-#EXTINF:-1 group-title="🌲松视TS",Realitykings
+#EXTINF:-1 group-title="💋欧美成人",Reality Kings HD
 http://88.212.7.11/live/test_realitykings_sd_hevc/playlist.m3u8
 
 
@@ -194,18 +103,7 @@ http://23.152.40.90:80/894044957/198305192/929.ts
 http://23.152.40.90:80/894044957/198305192/930.ts
 #EXTINF:-1 group-title="Brasileirinhas",Brasileirinhas-25
 http://23.152.40.90:80/894044957/198305192/931.ts
-#EXTINF:-1 group-title="Sessão",Sessão-Cinema 01
-http://23.152.40.90:80/894044957/198305192/932.ts
-#EXTINF:-1 group-title="Sessão",Sessão-Cinema 02
-http://23.152.40.90:80/894044957/198305192/933.ts
-#EXTINF:-1 group-title="Sessão",Sessão-Cinema 03
-http://23.152.40.90:80/894044957/198305192/934.ts
-#EXTINF:-1 group-title="Sessão",Sessão-Cinema 04
-http://23.152.40.90:80/894044957/198305192/935.ts
-#EXTINF:-1 group-title="Sessão",Sessão-Cinema 05
-http://23.152.40.90:80/894044957/198305192/936.ts
-#EXTINF:-1 group-title="Sessão",Sessão-Cinema 06
-http://23.152.40.90:80/894044957/198305192/937.ts
+
 #EXTINF:-1 group-title="ADULTO",XXX ADULTO 1
 http://23.152.40.90:80/894044957/198305192/943.ts
 #EXTINF:-1 group-title="ADULTO",XXX ADULTO 2
@@ -454,266 +352,6 @@ http://23.152.40.90:80/894044957/198305192/1088.ts
 http://23.152.40.90:80/894044957/198305192/1089.ts
 
 
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : 18EIGHTEEN.COM
-http://pirateiptv.online:80/AllieKlar/68779722/299812
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : ALEXA PEARL
-http://pirateiptv.online:80/AllieKlar/68779722/299826
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : ALICE BONG
-http://pirateiptv.online:80/AllieKlar/68779722/299822
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : ALISON TYLER
-http://pirateiptv.online:80/AllieKlar/68779722/299804
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : ANGELA WHITE
-http://pirateiptv.online:80/AllieKlar/68779722/299809
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : ANIKKA ALBRITE
-http://pirateiptv.online:80/AllieKlar/68779722/299793
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : AUSSIE ASS
-http://pirateiptv.online:80/AllieKlar/68779722/253674
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : AUTUMN FALLS
-http://pirateiptv.online:80/AllieKlar/68779722/299810
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : BACKROOMCASTINGCOUCH.COM
-http://pirateiptv.online:80/AllieKlar/68779722/299827
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : BAREBACK CUMPARTY (GAY)
-http://pirateiptv.online:80/AllieKlar/68779722/253677
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : BFFS
-http://pirateiptv.online:80/AllieKlar/68779722/253675
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : BLACK IS BETTER
-http://pirateiptv.online:80/AllieKlar/68779722/253678
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : BLACKED
-http://pirateiptv.online:80/AllieKlar/68779722/253679
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : BRATTYSIS
-http://pirateiptv.online:80/AllieKlar/68779722/253680
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : BRAZZERS
-http://pirateiptv.online:80/AllieKlar/68779722/253681
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : BWC
-http://pirateiptv.online:80/AllieKlar/68779722/253676
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : CHARLY SUMMER
-http://pirateiptv.online:80/AllieKlar/68779722/299782
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : CHEEKY
-http://pirateiptv.online:80/AllieKlar/68779722/253682
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : COUGAR SIGHTINGS
-http://pirateiptv.online:80/AllieKlar/68779722/253684
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : CRAZY ASIAN GFS
-http://pirateiptv.online:80/AllieKlar/68779722/253685
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : DANA DEARMOND
-http://pirateiptv.online:80/AllieKlar/68779722/299783
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : DARCIE BELLE
-http://pirateiptv.online:80/AllieKlar/68779722/299819
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : EVA LOVIA
-http://pirateiptv.online:80/AllieKlar/68779722/299808
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : FAKE TAXI
-http://pirateiptv.online:80/AllieKlar/68779722/253687
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : FEMALE FAKE TAXI
-http://pirateiptv.online:80/AllieKlar/68779722/253688
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : FEMJOY
-http://pirateiptv.online:80/AllieKlar/68779722/299803
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : FOURSOMES OR MORESOMES
-http://pirateiptv.online:80/AllieKlar/68779722/253689
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : GABBIE CARTER
-http://pirateiptv.online:80/AllieKlar/68779722/299813
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : GINGER PATCH
-http://pirateiptv.online:80/AllieKlar/68779722/253690
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : GIRLS GONE WILD
-http://pirateiptv.online:80/AllieKlar/68779722/253691
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : HANNAH HAYS
-http://pirateiptv.online:80/AllieKlar/68779722/299806
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : HOT SEXY PLUMPERS
-http://pirateiptv.online:80/AllieKlar/68779722/253693
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : HOTWIFE BOUND
-http://pirateiptv.online:80/AllieKlar/68779722/253694
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : INTERRACIAL SURRENDER
-http://pirateiptv.online:80/AllieKlar/68779722/253695
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : IVI REIN
-http://pirateiptv.online:80/AllieKlar/68779722/299802
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : JAMELIZ
-http://pirateiptv.online:80/AllieKlar/68779722/299814
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : JENNA JAMESON
-http://pirateiptv.online:80/AllieKlar/68779722/299788
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : KITTY JANE
-http://pirateiptv.online:80/AllieKlar/68779722/299789
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : KRYSTAL BOYD
-http://pirateiptv.online:80/AllieKlar/68779722/299790
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : KYLIE PAGE
-http://pirateiptv.online:80/AllieKlar/68779722/299816
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : LANA RHOADES
-http://pirateiptv.online:80/AllieKlar/68779722/299794
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : LEA LEXIS
-http://pirateiptv.online:80/AllieKlar/68779722/299780
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : LEAH GOTTI
-http://pirateiptv.online:80/AllieKlar/68779722/299792
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : LESBIANX.COM
-http://pirateiptv.online:80/AllieKlar/68779722/253696
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : LETS BANG THE BABYSITTER
-http://pirateiptv.online:80/AllieKlar/68779722/253697
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : LILITH LUST
-http://pirateiptv.online:80/AllieKlar/68779722/299824
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : LITTLE ASIANS
-http://pirateiptv.online:80/AllieKlar/68779722/253698
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : LITTLE CAPRICE
-http://pirateiptv.online:80/AllieKlar/68779722/299820
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : MARRIED AND CHEATING
-http://pirateiptv.online:80/AllieKlar/68779722/253699
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : MOMCOMESFIRST.COM
-http://pirateiptv.online:80/AllieKlar/68779722/299823
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : MOMS IN CONTROL
-http://pirateiptv.online:80/AllieKlar/68779722/253700
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : MR BABE DEEPFAKES
-http://pirateiptv.online:80/AllieKlar/68779722/253701
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : MY BOYFRIENDS DAD MAKES ME CUM
-http://pirateiptv.online:80/AllieKlar/68779722/253702
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : NATASHA VEGA
-http://pirateiptv.online:80/AllieKlar/68779722/299791
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : NAUGHTY AMERICA
-http://pirateiptv.online:80/AllieKlar/68779722/253703
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : PERFECTGIRLFRIEND
-http://pirateiptv.online:80/AllieKlar/68779722/299800
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : PUBLICBANG
-http://pirateiptv.online:80/AllieKlar/68779722/299821
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : PURE BBW
-http://pirateiptv.online:80/AllieKlar/68779722/253704
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : PURE MILF
-http://pirateiptv.online:80/AllieKlar/68779722/253705
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : REAL EX GIRLFRIENDS
-http://pirateiptv.online:80/AllieKlar/68779722/253707
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : REAL MILFS
-http://pirateiptv.online:80/AllieKlar/68779722/253706
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : RUDEBOIZ (GAY)
-http://pirateiptv.online:80/AllieKlar/68779722/253708
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : SASHA GREY
-http://pirateiptv.online:80/AllieKlar/68779722/299786
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : SENSUAL JANE
-http://pirateiptv.online:80/AllieKlar/68779722/299779
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : SHAIDEN ROGUE
-http://pirateiptv.online:80/AllieKlar/68779722/299797
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : SHEMALE ACCESS
-http://pirateiptv.online:80/AllieKlar/68779722/253709
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : SHOPLYFTER
-http://pirateiptv.online:80/AllieKlar/68779722/253710
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : SKYLA NOVEA
-http://pirateiptv.online:80/AllieKlar/68779722/299801
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : SOPHIA TRAXLER
-http://pirateiptv.online:80/AllieKlar/68779722/299784
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : SPECIAL DARK
-http://pirateiptv.online:80/AllieKlar/68779722/253711
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : STEP SIBLINGS CAUGHT
-http://pirateiptv.online:80/AllieKlar/68779722/253713
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : STEPMOM LESSONS
-http://pirateiptv.online:80/AllieKlar/68779722/253712
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : SUBMISSIVED
-http://pirateiptv.online:80/AllieKlar/68779722/253714
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : SUNNY LANE
-http://pirateiptv.online:80/AllieKlar/68779722/299828
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : SWEETIE FOX
-http://pirateiptv.online:80/AllieKlar/68779722/299825
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : TEEN FIDELITY
-http://pirateiptv.online:80/AllieKlar/68779722/253717
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : TEEN FILIPINA
-http://pirateiptv.online:80/AllieKlar/68779722/253716
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : TEENAGE AUDITIONS
-http://pirateiptv.online:80/AllieKlar/68779722/253718
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : TEENSINTHEWOODS.COM
-http://pirateiptv.online:80/AllieKlar/68779722/299799
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : THREESOME FANTASIES FULFILLED
-http://pirateiptv.online:80/AllieKlar/68779722/253719
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : TIFFANY TATUM
-http://pirateiptv.online:80/AllieKlar/68779722/299785
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : TS FACTOR
-http://pirateiptv.online:80/AllieKlar/68779722/253715
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : TUSHY
-http://pirateiptv.online:80/AllieKlar/68779722/253720
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : VICKI CHASE
-http://pirateiptv.online:80/AllieKlar/68779722/299787
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : VIOLA BAILEYS
-http://pirateiptv.online:80/AllieKlar/68779722/299796
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : WOWGIRLS
-http://pirateiptv.online:80/AllieKlar/68779722/253721
-
-#EXTINF:-1 tvg-logo="http://icons.tw:8080/images/d65fde4cc9ad54b825e8989fcf7e82eb.png" group-title="ADULT PREMIUM", XXXP : YOUNG FANTASIES
-http://pirateiptv.online:80/AllieKlar/68779722/253722
 
 
 
@@ -806,131 +444,131 @@ http://vewora.com:80/2900@@viber/jPAPDmgGQPQcVU7/3848
 
 
 
-#EXTINF:-1 group-title="💋[视频]欧美中字",布鲁克·佩奇-泡泡浴熟女骨头
+#EXTINF:-1 group-title="📽️[视频]欧美中字",布鲁克·佩奇-泡泡浴熟女骨头
 https://t33.cdn2020.com/video/m3u8/2025/08/17/90320aac/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",我如何成为成人奴隶
+#EXTINF:-1 group-title="📽️[视频]欧美中字",我如何成为成人奴隶
 https://t33.cdn2020.com/video/m3u8/2025/08/17/4cdf1219/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",勾引妈妈的男友先小穴后肛交
+#EXTINF:-1 group-title="📽️[视频]欧美中字",勾引妈妈的男友先小穴后肛交
 https://t33.cdn2020.com/video/m3u8/2025/08/17/a8fe0265/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",勾引法语家教
+#EXTINF:-1 group-title="📽️[视频]欧美中字",勾引法语家教
 https://t33.cdn2020.com/video/m3u8/2025/08/17/417a8b6d/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",梅拉妮·玛丽 BBC 饥饿小坏蛋被填满
+#EXTINF:-1 group-title="📽️[视频]欧美中字",梅拉妮·玛丽 BBC 饥饿小坏蛋被填满
 https://t33.cdn2020.com/video/m3u8/2025/08/17/d74209af/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",马克·多塞尔 – 教父的女儿
+#EXTINF:-1 group-title="📽️[视频]欧美中字",马克·多塞尔 – 教父的女儿
 https://t33.cdn2020.com/video/m3u8/2025/08/17/ee656ba3/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",潘妮洛普·凯-带你的青少年来上班日
+#EXTINF:-1 group-title="📽️[视频]欧美中字",潘妮洛普·凯-带你的青少年来上班日
 https://t33.cdn2020.com/video/m3u8/2025/08/17/064bc6c4/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",新感觉-瓦伦蒂娜·纳皮
+#EXTINF:-1 group-title="📽️[视频]欧美中字",新感觉-瓦伦蒂娜·纳皮
 https://t33.cdn2020.com/video/m3u8/2025/08/17/83745963/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",振作起来小可爱
+#EXTINF:-1 group-title="📽️[视频]欧美中字",振作起来小可爱
 https://t33.cdn2020.com/video/m3u8/2025/08/17/646e3a04/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",性感美人Emiri的BBC之旅
+#EXTINF:-1 group-title="📽️[视频]欧美中字",性感美人Emiri的BBC之旅
 https://t33.cdn2020.com/video/m3u8/2025/08/17/de6b55b9/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",吉赛尔玛丽-让我带你看看性先生
+#EXTINF:-1 group-title="📽️[视频]欧美中字",吉赛尔玛丽-让我带你看看性先生
 https://t33.cdn2020.com/video/m3u8/2025/08/17/a67cb977/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",愿意尝试后门的双胞胎
+#EXTINF:-1 group-title="📽️[视频]欧美中字",愿意尝试后门的双胞胎
 https://t33.cdn2020.com/video/m3u8/2025/08/17/d4533f7c/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",天真高校–安娜斯塔西亚·布莱克
+#EXTINF:-1 group-title="📽️[视频]欧美中字",天真高校–安娜斯塔西亚·布莱克
 https://t33.cdn2020.com/video/m3u8/2025/08/17/242448fa/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",伯爵们的妓女们
+#EXTINF:-1 group-title="📽️[视频]欧美中字",伯爵们的妓女们
 https://t33.cdn2020.com/video/m3u8/2025/08/17/26eb5ebe/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",Kayla.Summers老婆被围殴
+#EXTINF:-1 group-title="📽️[视频]欧美中字",Kayla.Summers老婆被围殴
 https://t33.cdn2020.com/video/m3u8/2025/08/17/a99e0600/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",班主任老师对即将上大学的班花的性教育
+#EXTINF:-1 group-title="📽️[视频]欧美中字",班主任老师对即将上大学的班花的性教育
 https://t33.cdn2020.com/video/m3u8/2025/08/17/07222ab6/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",抽烟的教训
+#EXTINF:-1 group-title="📽️[视频]欧美中字",抽烟的教训
 https://t33.cdn2020.com/video/m3u8/2025/09/20/0aade3b1/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",拜托他管教不懂事的女儿
+#EXTINF:-1 group-title="📽️[视频]欧美中字",拜托他管教不懂事的女儿
 https://t33.cdn2020.com/video/m3u8/2025/08/13/65bc53d1/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",疯狂人妻在丈夫面前上演活春宫
+#EXTINF:-1 group-title="📽️[视频]欧美中字",疯狂人妻在丈夫面前上演活春宫
 https://t33.cdn2020.com/video/m3u8/2025/08/17/42fb2cc3/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",跟闺蜜与姐姐的男朋友双飞先小穴后肛交
+#EXTINF:-1 group-title="📽️[视频]欧美中字",跟闺蜜与姐姐的男朋友双飞先小穴后肛交
 https://t33.cdn2020.com/video/m3u8/2025/08/17/e96af4ea/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",愿意尝试后门的双胞胎,
+#EXTINF:-1 group-title="📽️[视频]欧美中字",愿意尝试后门的双胞胎,
 https://t33.cdn2020.com/video/m3u8/2025/08/17/d4533f7c/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",伦娜·克朗-尊重或死亡
+#EXTINF:-1 group-title="📽️[视频]欧美中字",伦娜·克朗-尊重或死亡
 https://t33.cdn2020.com/video/m3u8/2025/08/17/43e49e17/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",叫不醒的老公
+#EXTINF:-1 group-title="📽️[视频]欧美中字",叫不醒的老公
 https://t33.cdn2020.com/video/m3u8/2025/08/17/cdc2e446/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",出轨的妻子被狗一样的被干
+#EXTINF:-1 group-title="📽️[视频]欧美中字",出轨的妻子被狗一样的被干
 https://t33.cdn2020.com/video/m3u8/2025/08/15/14695782/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",为了零用钱在黑人家打工的白人美女因为偷钱被主人的大鸡巴狠狠教训
+#EXTINF:-1 group-title="📽️[视频]欧美中字",为了零用钱在黑人家打工的白人美女因为偷钱被主人的大鸡巴狠狠教训
 https://t33.cdn2020.com/video/m3u8/2025/08/15/f7c6e213/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",为了庆祝男友的生日专门叫上闺蜜给他体验一下同时抽插两个蜜穴
+#EXTINF:-1 group-title="📽️[视频]欧美中字",为了庆祝男友的生日专门叫上闺蜜给他体验一下同时抽插两个蜜穴
 https://t33.cdn2020.com/video/m3u8/2025/08/15/c4a5ad49/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",为了改善睡眠被瑜伽教练骗上床的美女
+#EXTINF:-1 group-title="📽️[视频]欧美中字",为了改善睡眠被瑜伽教练骗上床的美女
 https://t33.cdn2020.com/video/m3u8/2025/08/15/7436cbd9/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",虽然很爱丈夫但寂寞人妻还是但不住对大鸡巴的渴望
+#EXTINF:-1 group-title="📽️[视频]欧美中字",虽然很爱丈夫但寂寞人妻还是但不住对大鸡巴的渴望
 https://t33.cdn2020.com/video/m3u8/2025/08/15/c4465ea6/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",用遥控玩具让美女意外高潮后带回家爆操内射
+#EXTINF:-1 group-title="📽️[视频]欧美中字",用遥控玩具让美女意外高潮后带回家爆操内射
 https://t33.cdn2020.com/video/m3u8/2025/08/15/35b26bce/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",想当明星的欧洲女模特被黑鬼的大鸡巴爆操
+#EXTINF:-1 group-title="📽️[视频]欧美中字",想当明星的欧洲女模特被黑鬼的大鸡巴爆操
 https://t33.cdn2020.com/video/m3u8/2025/08/15/9a490d2b/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",被五个黑人围着玩弄的美女大模特
+#EXTINF:-1 group-title="📽️[视频]欧美中字",被五个黑人围着玩弄的美女大模特
 https://t33.cdn2020.com/video/m3u8/2025/08/15/013fc315/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",为了满足摄像师男友的变态愿望模特女友勾引情侣被黑人男友的大黑屌干爆
+#EXTINF:-1 group-title="📽️[视频]欧美中字",为了满足摄像师男友的变态愿望模特女友勾引情侣被黑人男友的大黑屌干爆
 https://t33.cdn2020.com/video/m3u8/2025/08/15/41bd7b3a/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",为了赚钱献出第一次肛门
+#EXTINF:-1 group-title="📽️[视频]欧美中字",为了赚钱献出第一次肛门
 https://t33.cdn2020.com/video/m3u8/2025/08/15/ae0f3bfd/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",Kendra Sunderland&ampAlexa Grace-为了庆祝男友的生日专门叫上闺蜜给他体验一下同时抽插两个蜜穴
+#EXTINF:-1 group-title="📽️[视频]欧美中字",Kendra Sunderland&ampAlexa Grace-为了庆祝男友的生日专门叫上闺蜜给他体验一下同时抽插两个蜜穴
 https://t33.cdn2020.com/video/m3u8/2025/08/15/f9140da8/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",被大黑屌征服的白人女仆由主人带着分享给他的黑人朋友们一起享受
+#EXTINF:-1 group-title="📽️[视频]欧美中字",被大黑屌征服的白人女仆由主人带着分享给他的黑人朋友们一起享受
 https://t33.cdn2020.com/video/m3u8/2025/08/15/f7b249ee/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",顶级模特大美女和两个黑人同事做爱被内射用手机播放声音给男朋友听
+#EXTINF:-1 group-title="📽️[视频]欧美中字",顶级模特大美女和两个黑人同事做爱被内射用手机播放声音给男朋友听
 https://t33.cdn2020.com/video/m3u8/2025/08/15/8387286d/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",大美女Abigaile Johnson初次体验black巨炮
+#EXTINF:-1 group-title="📽️[视频]欧美中字",大美女Abigaile Johnson初次体验black巨炮
 https://t33.cdn2020.com/video/m3u8/2025/08/15/9306f8f4/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",俱乐部的假期
+#EXTINF:-1 group-title="📽️[视频]欧美中字",俱乐部的假期
 https://t33.cdn2020.com/video/m3u8/2025/08/15/d14f7130/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",想做爱的美女妹妹直接全裸上了懒虫哥哥的床
+#EXTINF:-1 group-title="📽️[视频]欧美中字",想做爱的美女妹妹直接全裸上了懒虫哥哥的床
 https://t33.cdn2020.com/video/m3u8/2025/08/15/e6df8d36/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",家人出差独自在家的美少女用APP约炮没想到来了根大黑屌
+#EXTINF:-1 group-title="📽️[视频]欧美中字",家人出差独自在家的美少女用APP约炮没想到来了根大黑屌
 https://t33.cdn2020.com/video/m3u8/2025/08/15/ca44971d/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",对性爱痴迷的女色情狂近距离拍摄被大鸡巴爆操
+#EXTINF:-1 group-title="📽️[视频]欧美中字",对性爱痴迷的女色情狂近距离拍摄被大鸡巴爆操
 https://t33.cdn2020.com/video/m3u8/2025/08/15/7fec2f72/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",假期的作业
+#EXTINF:-1 group-title="📽️[视频]欧美中字",假期的作业
 https://t33.cdn2020.com/video/m3u8/2025/08/15/51b6896d/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",放荡庄园
+#EXTINF:-1 group-title="📽️[视频]欧美中字",放荡庄园
 https://t33.cdn2020.com/video/m3u8/2025/08/17/7152475b/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",新感觉
+#EXTINF:-1 group-title="📽️[视频]欧美中字",新感觉
 https://t33.cdn2020.com/video/m3u8/2025/08/17/83745963/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",分享老公的大屌给别的女人
+#EXTINF:-1 group-title="📽️[视频]欧美中字",分享老公的大屌给别的女人
 https://t33.cdn2020.com/video/m3u8/2025/08/13/7ee58e5e/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",和同父异母哥哥的乱伦
+#EXTINF:-1 group-title="📽️[视频]欧美中字",和同父异母哥哥的乱伦
 https://t33.cdn2020.com/video/m3u8/2025/08/13/3d1a34e5/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",分享她炮友给我体验真正的高潮
+#EXTINF:-1 group-title="📽️[视频]欧美中字",分享她炮友给我体验真正的高潮
 https://t33.cdn2020.com/video/m3u8/2025/08/15/ffe02094/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",机枪手-kira
+#EXTINF:-1 group-title="📽️[视频]欧美中字",机枪手-kira
 https://t33.cdn2020.com/video/m3u8/2025/09/20/d72e3954/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",机枪手第2集-kira
+#EXTINF:-1 group-title="📽️[视频]欧美中字",机枪手第2集-kira
 https://t33.cdn2020.com/video/m3u8/2025/09/20/0e208c51/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",机枪手第3集-luna
+#EXTINF:-1 group-title="📽️[视频]欧美中字",机枪手第3集-luna
 https://t33.cdn2020.com/video/m3u8/2025/09/20/30f4138a/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",饥饿小坏蛋被填满
+#EXTINF:-1 group-title="📽️[视频]欧美中字",饥饿小坏蛋被填满
 https://t33.cdn2020.com/video/m3u8/2025/08/17/d74209af/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",美女享受被两根大鸡巴双插
+#EXTINF:-1 group-title="📽️[视频]欧美中字",美女享受被两根大鸡巴双插
 https://t33.cdn2020.com/video/m3u8/2025/08/13/a4b123e4/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",摇滚小妞在公共场合被干,
+#EXTINF:-1 group-title="📽️[视频]欧美中字",摇滚小妞在公共场合被干,
 https://t33.cdn2020.com/video/m3u8/2025/10/24/665b42ed/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",放荡主厨的双插早餐,
+#EXTINF:-1 group-title="📽️[视频]欧美中字",放荡主厨的双插早餐,
 https://t33.cdn2020.com/video/m3u8/2025/09/20/0dc3473d/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",带你的青少年来上班日,
+#EXTINF:-1 group-title="📽️[视频]欧美中字",带你的青少年来上班日,
 https://t33.cdn2020.com/video/m3u8/2025/08/17/064bc6c4/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",热辣尤物vikkifox,
+#EXTINF:-1 group-title="📽️[视频]欧美中字",热辣尤物vikkifox,
 https://t33.cdn2020.com/video/m3u8/2025/10/24/6061b0d1/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",熟女人妻大战黑屌,
+#EXTINF:-1 group-title="📽️[视频]欧美中字",熟女人妻大战黑屌,
 https://t33.cdn2020.com/video/m3u8/2025/09/20/36ac4d48/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",爱霸凌的女学生被教育,
+#EXTINF:-1 group-title="📽️[视频]欧美中字",爱霸凌的女学生被教育,
 https://t33.cdn2020.com/video/m3u8/2025/09/20/65ea276d/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",捣蛋护士的第一天,
+#EXTINF:-1 group-title="📽️[视频]欧美中字",捣蛋护士的第一天,
 https://t33.cdn2020.com/video/m3u8/2025/08/17/5684486c/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",老师对校花的性教育,
+#EXTINF:-1 group-title="📽️[视频]欧美中字",老师对校花的性教育,
 https://t33.cdn2020.com/video/m3u8/2025/08/17/07222ab6/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",用肉体换来好的成绩,
+#EXTINF:-1 group-title="📽️[视频]欧美中字",用肉体换来好的成绩,
 https://t33.cdn2020.com/video/m3u8/2025/09/20/8fe9d5a4/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",用肛交回礼这样你满意吗,
+#EXTINF:-1 group-title="📽️[视频]欧美中字",用肛交回礼这样你满意吗,
 https://t33.cdn2020.com/video/m3u8/2025/09/20/0ce05b22/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",用玩具让美女高潮爆操内射,
+#EXTINF:-1 group-title="📽️[视频]欧美中字",用玩具让美女高潮爆操内射,
 https://t33.cdn2020.com/video/m3u8/2025/08/15/35b26bce/index.m3u8
-#EXTINF:-1 group-title="💋[视频]欧美中字",人妻在丈夫面前上演活春宫,
+#EXTINF:-1 group-title="📽️[视频]欧美中字",人妻在丈夫面前上演活春宫,
 https://t33.cdn2020.com/video/m3u8/2025/08/17/42fb2cc3/index.m3u8
